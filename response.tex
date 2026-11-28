@@ -1,0 +1,229 @@
+\documentclass[10pt,prx]{revtex4-2}
+
+
+\pdfoutput=1
+\usepackage{graphicx,amsmath,amssymb,mathrsfs,enumerate,bm}
+
+\usepackage{graphicx,rotate}
+%\usepackage{float}
+\usepackage{tocloft}
+\usepackage[caption=false]{subfig}
+\usepackage[dvipsnames]{xcolor}
+
+\usepackage{soul}
+
+
+\usepackage[colorlinks=true,
+linkcolor=blue,
+urlcolor=blue,
+citecolor= blue]{hyperref}
+
+
+\usepackage[papersize={8.5in,11in}]{geometry}
+
+\geometry{top= 1.5 cm, left= 1.5 cm, right= 1.5 cm, bottom = 1.5 cm}
+
+\def\lsb{\left[} %left square bracket
+\def\rsb{\right]} %right square bracket
+\def\t{\mathrm} %text-mode
+
+\newcommand{\bB}{\boldsymbol{B}}
+\newcommand{\bk}{\boldsymbol{k}}
+\newcommand{\nh}{\hat{\boldsymbol{n}}}
+\newcommand{\bs}[1]{\boldsymbol{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+
+
+\noindent Dear Editor,\\
+\\
+\noindent Thank you very much for arranging the review of our manuscript ``Imprint of the relative pseudospin structure of conjugate nodes on magnetotransport and spin currents in Weyl/multi-Weyl semimetals'' (OT-1069). We thank both referees for their careful reading and their constructive comments. We have addressed all the points raised by the editor and the referees. Detailed responses are provided below, with the comments of the editor and the referees highlighted in blue, and they constitute the Reviewer-Responsive Changes for each review. In the highlighted copy of the revised manuscript, the changes made in response to Reviewer 1 are in red, those made in response to Reviewer 2 are in blue, and those made in response to the editor are in green. While revising, we have also re-examined all the calculations with independent analytical and numerical checks, and the few corrections that have resulted from these checks are shown in orange and listed in the last section of this letter. Equation, table, and figure numbers refer to the original submission unless they are marked as revised. In view of these changes, we trust that the manuscript will now be judged suitable for publication.
+\\
+
+\noindent Sincerely,
+
+\noindent Ipsita Mandal
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{\bf Editor}
+\begin{enumerate}
+
+\item {\color{blue} Please shorten the title by deleting needless descriptive phrasing or words.}
+
+The title now reads ``Relative pseudospin structure of Weyl/multi-Weyl nodes in magnetotransport and spin currents''.
+
+\item {\color{blue} Add the DOI in parens to each journal reference, and the ISBN in parens to every book reference.}
+
+Every journal reference now carries its DOI in parentheses, and the preprints carry their arXiv or SSRN DOI. The reference list contains no books. We have also corrected DOIs that were stored with a resolver prefix.
+
+\item {\color{blue} If your article contains images, please include high resolution source files for each of the images in your revised submission. Minimum requirements for figure source files are: 300 dpi for photographs, 600 dpi for linework images (e.g., graphs).}
+
+All the figures are line art. They have been regenerated at 600 dpi at their natural size, which exceeds 600 dpi at the printed width, and the source files are included in the submission.
+
+\item {\color{blue} Include a highlighted copy showing all changes, coloured differently for each reviewer, and separate point-by-point explanations of the changes, one for each review.}
+
+The highlighted copy uses red for Reviewer 1, blue for Reviewer 2, green for the editor, and orange for the corrections that have resulted from our own re-examination. The point-by-point explanations follow below, one section for each review.
+
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{\bf Reviewer 1 (Reviewer-Responsive Changes)}
+
+We thank the referee for the positive assessment and the recommendation of acceptance subject to minor revisions.
+
+\begin{enumerate}
+
+\item {\color{blue} This work is purely theoretical and lacks connections to existing experimental results. In real materials such as TaAs/TaP/NbAs, node pairs are related by mirror symmetries, corresponding to the reflection-type pseudospin configurations studied in this manuscript. It is recommended to add discussions addressing the following point: under realistic experimental conditions, which of the present predictions (e.g., zero-field transport anisotropy, angular dependence of the critical scattering ratio for sign reversal) can be experimentally measured.}
+
+We have added a discussion of the experimental relevance to Sec.~V, with references to the band-structure work on the TaAs family [Weng et al., Phys. Rev. X 5, 011029 (2015)] and to the magnetotransport experiments on TaAs and TaP [Huang et al., Phys. Rev. X 5, 031023 (2015); Zhang et al., Nat. Commun. 7, 10735 (2016); Arnold et al., Nat. Commun. 7, 11615 (2016)]. The new paragraph makes four points.
+
+First, the mirrors of the TaAs family relate the nodes of a pair, but the symmetry alone does not fix the relative pseudospin structure. While answering a comment of Reviewer 2, we have shown that a mirror-related pair realises a reflection if the pseudospin is invariant under the mirror, model $a$ if the pseudospin transforms as the physical spin, and a non-symmetric structure in general (revised Sec.~III E). Which case applies follows from the Bloch eigenvectors or from the measured spin and orbital textures of the nodes.
+
+Second, the most direct signature is the angular dependence of the weak-field longitudinal magnetoconductance. For a reflection-type structure, the critical ratio depends strongly on the angle between $\bB$ and the axis $\nh$ (Figs.~2 and 7). At a fixed ratio of the amplitudes, which is set by the disorder of a sample, the sign of the coefficient of $B^2$ can therefore change as the field is rotated with $\boldsymbol E\parallel\bB$. For untilted Weyl nodes, we now show in closed form [revised Eq.~(37)] that no sign change occurs for $\bB\perp\nh$. Such angle-resolved measurements require the control of the current jetting [dos Reis et al., New J. Phys. 18, 085006 (2016); Liang et al., Phys. Rev. X 8, 031002 (2018); Ong and Liang, Nat. Rev. Phys. 3, 394 (2021)].
+
+Third, the zero-field anisotropy is measurable, but the factor $1/(1+\varpi)$ multiplies the anisotropy of the velocities [Eq.~(31)]. It can be isolated only if the velocity tensor is known independently, for instance from quantum oscillations or ab initio calculations. In a tetragonal crystal, the pairs related by the fourfold rotation have differently oriented axes, and the measured anisotropy is the sum over the pairs.
+
+Fourth, the nodes of the TaAs family are tilted and anisotropic, and in TaP the Fermi pockets of a pair can merge. The description by a conjugate pair applies when the chemical potential is close to the nodes.
+
+\item {\color{blue} A symbol table is suggested in Section II to summarize the quantities in the manuscipt for better readability.}
+
+We have added Table~I in Sec.~II, which lists the principal symbols, their meaning, and the equations or sections where they are defined. The subsequent tables have been renumbered accordingly (Table~V of the original submission is now Table~VI).
+
+\item {\color{blue} For Table V, please add a concise caption explaining that dashes indicate no sign reversal occurs within the scanned parameter window.}
+
+The caption of the critical-ratio table (now Table~VI) states the scanned window explicitly: $0.025\leq r_\beta\leq12.8$ for $J=1$ and $0.05\leq r_\beta\leq3.2$ for $J=2$ and $J=3$. We have also added the stronger result that all the dashes occur at $\psi=90^\circ$, where the closed sectors show that the sign does not change for any $r_\beta$.
+
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{\bf Reviewer 2 (Reviewer-Responsive Changes)}
+
+We are grateful to the referee for the very careful report and for having re-derived a large part of our analytical results independently. The comments have led to several improvements, in particular to analytical derivations of the symmetry relations that were stated as numerical observations before and to a closed-form result for the coefficient of the quadratic field dependence.
+
+\subsection*{Major comments}
+
+\begin{enumerate}
+
+\item {\color{blue} The phrase ``all through the internode vertex corrections'' in the abstract and summary is inaccurate. As Eq. (19) shows, Xi also enters the OUT-scattering rate for $B\neq0$, through the dipole term $k^T\, \Xi\, N^{(1)}$. The constant rate on the Fermi surface for $\kappa_{\rm par} = +1$ in Eq. (73) is precisely such an effect. (a) Please rephrase. (b) Please specify which $\tau_\chi(\theta)$ is used for the ``RTA'' curves in Fig. 1 (right) and Fig. 4 (right): does it include the Xi-dependent dipole term? This is currently ambiguous, since no RTA curve is shown for $\psi = \pi/2$.}
+
+(a) The referee is right. The abstract now states that the structure acts through the internode scattering kernel, namely the out-scattering rate and the vertex corrections, and the first paragraph of Sec.~V has been rephrased in the same way.
+
+(b) The RTA curves use the full out-scattering rate of Eq.~(19), including its dipole term, which depends on $\Xi$, and they drop the in-scattering term. This is now stated in Sec.~III D and in Appendix~C. For Fig.~1 (right), $\nh\parallel\bB$ and $\varkappa_\parallel=-1$ for both models. The rates of models $a$ and $b$ coincide and the RTA curve is common to both. The caption now says so. For Fig.~4 (right), we have added the RTA curve for $\psi=\pi/2$, whose rate is constant on the Fermi surface. This addition has corrected a statement of the original text. The exact response for $\psi=\pi/2$ is positive, the RTA with its own rate is positive as well and about twice as large, and only the RTA of model $a$ is negative. The revised text of Sec.~IV D states that the vertex corrections do not cancel for $\psi=\pi/2$ and reduce the response, and it attributes the difference between the two RTA curves to the dipole terms of the rates.
+
+\item {\color{blue} Generality of Xi and the implicit restriction to symmetric Xi. [...] (a) Inversion-related pairs. [...] models a and b EXHAUST all possibilities for inversion-related pairs. (b) Mirror-related pairs (e.g. TaAs). [...] The statement that TaAs realises model b therefore depends on the representation of the mirror on the two-band subspace. Please qualify it accordingly.}
+
+We agree, and we thank the referee for these two observations, which we have verified and incorporated.
+
+Sec.~II B now introduces the general admissible structure $\Xi=-D$, with $D$ a rotation by $\vartheta$ about $\hat{\boldsymbol m}$, and states explicitly that several exact statements use $\Xi^{\rm T}=\Xi$. We therefore restrict ourselves to model $a$ and the reflections unless stated otherwise. We have corrected the statement below Eq.~(6), which now reads $\Xi_{-+}=\Xi$ and $\Xi_{+-}=\Xi^{\rm T}$ with $\Xi_{\chi'\chi}=\Xi^{\rm T}_{\chi\chi'}$ in general. The statements of Appendix~A and of the zero-field solution that use the symmetry, including $\mathcal A_+=\mathcal A_-$, are now marked as such. The formalism and the numerical solvers apply to every $\Xi$, since the solvers use $R^+(R^-)^{\rm T}$ directly.
+
+(a) Sec.~III E now shows that $U_P^2\propto\mathbb{I}$ implies $D^2=\mathbb{I}$. Hence $\Xi=-D$ is symmetric, and model $a$ and the reflections exhaust the structures of inversion-related pairs. The restriction is therefore no limitation for these pairs, consistent with the centrosymmetric setting of Knoll and Timm.
+
+(b) For mirror-related pairs, Sec.~III E now lists the three types of structures that follow from $\Xi=M\,D$ with $D^2=\mathbb{I}$. A mirror-invariant pseudospin gives the reflection along $\bs Q$ (model $b$), a pseudospin that transforms as the physical spin gives $D=-M$ and $\Xi=-\mathbb{I}$ (model $a$), and a rotation by $\pi$ about an axis at a generic angle to $\hat{\bs s}$ gives a non-symmetric $\Xi$. The statement on TaAs has been qualified accordingly. The structure of a given pair follows from the Bloch eigenvectors of the two nodes, and it is not fixed by the symmetry alone.
+
+\item {\color{blue} Basis of the Onsager relation, Eq. (36). [...] (a) For $J = 1$, $k^T\, \Xi\, k'$ is invariant under joint reversal of both momenta for ANY Xi. [...] (b) For $J \geq 2$, the relevant condition is $P\, \Xi\, P = \Xi$. (c) For $\eta_B = \eta_O = 0$, the collision operator is symmetric and $D^{-1} L$ is antisymmetric [...] A numerical check with $\eta_B = \eta_O = 0$ would make this explicit. (d) The relations found numerically in Sec. IV C [...] appear derivable from time reversal combined with $C_{2y}$ [...] Please derive these relations analytically, and identify the corresponding symmetry for $\tilde\phi_n = \pm\pi/2$ at $J = 2$.}
+
+We are grateful for this comment, which has led to the largest improvement of the revised manuscript.
+
+(a) Sec.~III C now attributes Eq.~(35) to the inversion with the exchange of the nodes, which requires a symmetric $\Xi$, and Eq.~(36) to the time reversal $(\chi,\hat{\bk})\to(\chi,-\hat{\bk})$ with the microreversibility $\mathcal W_{\chi\chi'}(\hat{\bk},\hat{\bk}')=\mathcal W_{\chi'\chi}(-\hat{\bk}',-\hat{\bk})$. For $J=1$, this holds for every $\Xi$, and only Eq.~(35) needs a symmetric $\Xi$, as the referee points out.
+
+(b) Sec.~IV C now states the condition $\mathsf P\,\Xi\,\mathsf P=\Xi$ for both maps.
+
+(d) We have derived the relations in a general form [revised Eq.~(84)]. For an orthogonal map $\bk\to\mathcal O\,\bk$ that acts as $\hat{\boldsymbol d}\to\mathsf P_{\mathcal O}\,\hat{\boldsymbol d}$, the BC transforms with the factor $\det\mathcal O\,\det\mathsf P_{\mathcal O}$. The map $\bk\to\mathsf M_y\,\bk$ (time reversal combined with $C_{2y}$, as suggested by the referee) leaves $\bB$, the tilts along $\hat{\boldsymbol z}$, $D_\chi$, $\xi_\chi$, and the source invariant and reverses $D^{-1}_\chi\hat L$. The symmetry of the collision operator and the antisymmetry of $D^{-1}_\chi\hat L$ then give $\sigma_{ij}(\bB;\nh)=\mathfrak e_i\,\mathfrak e_j\,\sigma_{ji}(\bB;\mathsf P_y\nh)$ with $\mathfrak e=(1,-1,1)$. For $n_y=0$, which is $\tilde\phi_n\in\{0,\pi\}$, this yields the three relations for every $J$, $\psi$, and $\upsilon$ and for any tilts along $\hat{\boldsymbol z}$, as the referee anticipated. The symmetry for $\tilde\phi_n=\pm\pi/2$ at $J=2$ is the time reversal combined with the mirror $\mathsf M_y$, which exchanges the nodes: $(\chi,\bk)\to(-\chi,C_{2y}\,\bk)$. It acts with $\mathsf P'=\mathrm{diag}(1,-1,-1)$ for $J=2$, and it requires $\bs t_-=-\bs t_+$. Our derivation has revealed an error in the original text, which claimed the relations at $\tilde\phi_n=\pm\pi/2$ for every tilt along $\hat{\boldsymbol z}$. For equal tilts they do not hold. The numerical solution confirms this: for $J=2$, $\psi=\pi/4$, $\upsilon=2\pi/9$, $\alpha_B=0.05$, and equal tilts, the relations are violated by about $3\%$, whereas for untilted nodes and opposite tilts they hold to the accuracy of the Galerkin expansion (relative deviation $10^{-5}$ at the cutoff $L=12$).
+
+The two maps together have a further consequence. For $J=2$ with untilted nodes or opposite tilts, they give $\boldsymbol\sigma(\bB;\nh)=\boldsymbol\sigma(\bB;\mathsf P\nh)$ for every $\nh$. Hence Eqs.~(35) and (36) hold for $J=2$ and every $\psi$, although the kernel itself is not invariant. We have confirmed numerically that Eq.~(36) holds to the numerical floor for $J=2$, $\psi=\pi/4$, $\tilde\phi_n=\pi/6$, and $\upsilon=2\pi/9$ for untilted nodes and opposite tilts, and that it is violated by $4\%$ for equal tilts. The original statement that Eqs.~(35) and (36) do not hold for $J=2$ and $0<\psi<\pi/2$ has been corrected accordingly. For $\bB\parallel\hat{\boldsymbol z}$, the map $(\chi,\bk)\to(-\chi,\mathsf M_z\,\mathcal R_z(\pi/2)\,\bk)$ gives $\sigma_{xx}=\sigma_{yy}$ for $J=2$ with untilted nodes or opposite tilts. The corresponding row of Table~IV (now Table~V), which listed five independent elements, now lists three for these tilts and four for equal tilts. We have confirmed numerically that $\sigma_{xx}=\sigma_{yy}$ and $\sigma_{xy}=-\sigma_{yx}$ hold to machine precision in the former case, and that $\sigma_{xx}$ and $\sigma_{yy}$ differ by $6\%$ for equal tilts.
+
+(c) We have performed the suggested check. For $\eta_B=\eta_O=0$, $J=2$, $\psi=\pi/4$, and generic $\tilde\phi_n$, both $\sigma_{ij}(\bB)=\sigma_{ji}(-\bB)$ and the relations of revised Eq.~(84) hold to the numerical floor (relative deviation $2\times10^{-7}$ for the cutoff $L=16$, equal to that of the exactly symmetric case $\psi=0$). For $\eta_B=\eta_O=1$, the relations of revised Eq.~(84) are violated at generic $\tilde\phi_n$ at the level of $3\times10^{-6}$ to $10^{-5}$ for $\alpha_B=0.05$ to $0.1$. This confirms the referee's conclusion that the slight violation arises from the BC and OMM terms. These results are reported in Sec.~IV C.
+
+\item {\color{blue} O(B) field correction to the Berry curvature. The terms linear in B in Eqs. (42), (61) and (84) arise only from the OMM-induced shift of the Fermi surface. At the same order in B, the field-induced (positional-shift) correction to the Berry curvature also contributes in general [Gao, Yang, Niu, Phys. Rev. Lett. 112, 166601 (2014)]. Please either include it or justify its omission, e.g. by consistency with the framework of Ref. [18]. At minimum, state the approximation explicitly.}
+
+We have added a paragraph to Sec.~II A that states the approximation explicitly and cites Gao, Yang, and Niu. The SBE is that of the semiclassical theory to the first order in $\bB$, which is the framework of the earlier beyond-RTA works, including Ref.~[18], and the field-induced correction to the BC and the second-order energy correction are not included. They contribute at the same order as the OMM-induced shift of the Fermi surface, namely at the order $B^2$ to the magnetoconductivity and at the order $B$ to the intrinsic spin response. The field-dependent coefficients are therefore those of the first-order theory. The omission does not affect the conclusions about the relative pseudospin structure, for the following reason. For a fixed chirality, the Hamiltonians of all the structures are related by a unitary transformation of the pseudospin, since $\Xi=-D$ with $D\in SO(3)$. Every single-node quantity, including these field-induced corrections, is therefore the same for all the structures. For isotropic nodes, the corrections are also covariant under the rotations about $\bB$. They preserve the sector structure and the exact relations, which rest on the internode overlap and on the transformation properties of the single-node Hamiltonians. We have also added the inclusion of these corrections in the exact solution to the outlook.
+
+\item {\color{blue} Dependence on Ref. [18] and reproducibility. [...] Please include, in the main text or an appendix, at least: the normalisation of $\beta_{\chi\chi'}$; the definition of $\delta\sigma$ (absolute or relative; units); what is held fixed when $r_\beta$ is scanned (e.g. does $\mu\tau_0 = 15$ fix $\beta_{\rm intra}$?). The roots at small $r_\beta$ are stated to depend on the step in alpha. For the closed sectors ($\psi = 0, \pi/2$), the $\alpha^2$ coefficient should be obtainable analytically by the same technique as Eq. (56). A comparison with the numerics is recommended.}
+
+We have added Appendix~C, which makes the manuscript reproducible on its own. Appendix~C 1 gives the normalisation of the amplitudes through $\tau_0^{-1}=(\beta^2_{\rm intra}+\beta^2_{\rm inter})\,\nu_J$. It states that $\mu\,\tau_0=15$ fixes the sum $\beta^2_{\rm intra}+\beta^2_{\rm inter}$. The intranode amplitude therefore decreases as $r_\beta$ grows, and the appendix gives the explicit amplitudes and $\varpi=r_\beta^2/(1+r_\beta^2)$. It defines $\delta\sigma_{ij}=\sigma_{ij}(\bB)/\sigma_{ij}(0)-1$ as a dimensionless relative change, with the even part in $\bB$ for tilted nodes and the units of $\sigma_0$, and it defines the dimensionless field $\alpha_B$ for all $J$ and the RTA. It also describes the Galerkin solver and its cutoffs. Appendix~C 2 specifies the Richardson extraction of the coefficient $c_2$ of $\alpha_B^2$, the grids of $r_\beta$, the root search, and the recomputation of small roots with the halved step.
+
+Regarding the closed sectors, we have followed the referee's suggestion and obtained the coefficient of $\alpha_B^2$ without a finite step (Appendix~C 3). We have written an independent solver of the closed sector in the variables $(|\boldsymbol d|,\Theta)$ and extracted $c_2$ as an exact Taylor coefficient through a contour integral over the complex field, which is independent of the radius to ten digits. For untilted Weyl nodes, all integrands are polynomials in $\cos\theta$ to the order $B^2$, and $c_2$ is a rational function of $\varpi$, which we have determined exactly [revised Eq.~(37)]:
+\begin{align*}
+c_2=\frac{45-96\,\varpi-19\,\varpi^2+8\,\varpi^3}{45\,\varpi\left(1+\varpi\right)}\quad(\varkappa_\parallel=-1)\,,\qquad
+c_2=\frac{45-66\,\varpi+8\,\varpi^2+32\,\varpi^3}{45\,\varpi}\quad(\varkappa_\parallel=+1)\,.
+\end{align*}
+The first gives $r_c=0.8825$, in agreement with the finite-step value $0.88$, and the second is positive for all $\varpi$. Hence no sign change occurs for $\bB\perp\nh$ for any ratio of the amplitudes. Table~VII of Appendix~C compares the step-free critical ratios with those of the Galerkin solver for $J=1$, $2$, and $3$, three tilt configurations, and $\psi=0$ and $\pi/2$. They agree to better than $10^{-3}$ for $J=1$ and $J=2$, except for $J=1$ with opposite tilts, where $c_2$ is only of the order $10^{-4}$ near the root. There, the finite-step extraction reaches the round-off error of $\delta\sigma_\parallel$ divided by the square of the step, which explains the step dependence of the roots mentioned by the referee, and the step-free value $4.35$ replaces $4.37$. The comparison has also revealed that the Galerkin value for $J=3$ with opposite tilts at $\psi=\pi/2$ was not converged at the cutoff $L=12$. It converges to the step-free value $1.66$ for $L\gtrsim20$, and the table now lists $1.66$ instead of $1.56$ (see the last section of this letter). The same sector solver reproduces Eqs.~(56), (79)--(81), (88), and (89) and all entries of Table~III to at least eight digits.
+
+Ref.~[18] is publicly available on SSRN (DOI 10.2139/ssrn.7646118), and the conventions taken from it are now repeated in Appendix~C.
+
+\item {\color{blue} Physical realisability of $J = 2$ with $0 < \psi < \pi/2$. For inversion-related multi-Weyl pairs, $D = P\, \Xi$ with $D^2 = I$ implies $P\, \Xi\, P = \Xi$. Hence $\psi$ is restricted to $\{0, \pi/2\}$. [...] Please state this explicitly.}
+
+We agree, and we have verified the argument. Sec.~IV A now shows that $U_P\,H^+(\bk)\,U_P^\dagger=H^-(-\bk)$ gives $\Xi=D\,\mathsf P$ with $D^2=\mathbb{I}$, which implies $\mathsf P\,\Xi\,\mathsf P=\Xi$ for a reflection and hence $\psi\in\{0,\pi/2\}$ for $J=2$. It states explicitly that the results for $J=2$ at intermediate angles (Figs.~4, 5, and 6, Table~VI, and the corresponding rows of Table~V) apply to pairs that are not related by the inversion, such as mirror-related pairs, and that every $\psi$ is compatible with the inversion for $J=3$. The captions of the affected tables and figures repeat this restriction.
+
+\end{enumerate}
+
+\subsection*{Minor comments}
+
+\begin{enumerate}
+
+\item {\color{blue} Sec. IV B: ``in the variables of Eq. (30)'' should presumably refer to Eq. (77) or to the variables of Appendix B.}
+
+Corrected. The text now refers to the variables $(|\boldsymbol d|,\Theta)$ of Eq.~(77) [revised Eq.~(78)].
+
+\item {\color{blue} Around Eq. (57), the text cites Eq. (22) for the kernel. For n perpendicular to B, the internode $m = \pm1$ kernel contains $\cos(\phi + \phi')$ [...] the wording should be made precise.}
+
+The text now states that the kernel is that of Eq.~(22) for $\nh\parallel\bB$, whereas for $\nh\perp\bB$ its internode part with $m=\pm1$ contains $\cos(\varphi+\varphi')$, which couples $m=+1$ to $m=-1$. It then states that in both cases no component with $m=0$ is generated.
+
+\item {\color{blue} Sec. III E, BHZ remark: in the continuum BHZ model, integer quantisation is supplied by the $B k^2$ regularisation term (ultraviolet), rather than by a ``fermion-doubled partner''. Please rephrase.}
+
+We thank the referee for this correction. The sentence now states that the integer quantisation of the Hall response of each block is supplied by the term quadratic in the momentum, which regularises the continuum model in the ultraviolet.
+
+\item {\color{blue} Eq. (43) assumes equal $g_0$ ``as for an inversion-related pair'', but TaAs is noncentrosymmetric. For mirror-related pairs only the component along s is equal, and in a time-reversal-symmetric material the total anomalous Hall conductivity vanishes. Please clarify the range of applicability.}
+
+We have added that Eq.~(43) applies to an isolated pair, for instance in an inversion-symmetric Weyl semimetal with broken time-reversal symmetry. For mirror-related nodes, only the component of $\boldsymbol g_0$ along the normal of the mirror is equal for the two nodes. In a time-reversal-symmetric material such as TaAs, the anomalous Hall conductivity summed over all the pairs vanishes, and the filled-state spin response requires the lattice integral over the whole Brillouin zone, as in Sun et al.
+
+\item {\color{blue} Fig. 2: the untilted and equal-tilt curves appear to extend to a point with $r_c \approx 1.6$ near $\psi = \pi/2$, whereas Table V lists ``--'' at 90 degrees. Please state the largest $\psi$ plotted and the scanned range of $r_\beta$.}
+
+The referee is right that the curves extend close to $\pi/2$. The largest angles with a sign change in the scanned range $0.025\leq r_\beta\leq12.8$ are $\psi=88^\circ$ for the untilted nodes and for equal tilts ($r_c=1.57$ and $1.62$) and $\psi=85^\circ$ for opposite tilts along $\bB$. The curves end there. This is now stated in Sec.~III D and in the caption of Fig.~2. At $\psi=90^\circ$, the closed sector shows that the coefficient of $\alpha_B^2$ is positive for all $0<\varpi<1$. The critical ratio therefore leaves every finite range as $\psi\to\pi/2$, consistent with the dash in the table.
+
+\item {\color{blue} Fig. 6 (right): at upsilon $= \pi/2$ the response at alpha $= 0.05$ is positive, while Fig. 7 gives $r_c < 1/2$ there, which implies a negative alpha$^2$ coefficient. Presumably higher orders dominate at this field. Please add a sentence to that effect.}
+
+We have added this sentence. The left panel of Fig.~6 confirms the explanation, since the response at $\upsilon=\pi/2$ is negative up to $\alpha_B\simeq0.045$ and changes sign only close to $\alpha_B=0.05$.
+
+\item {\color{blue} Overloaded notation, which I recommend disentangling: alpha: model label, dimensionless field, and Cartesian index; kappa: rescaled momentum, and the exponent a+2 in (B14), alongside varkappa; A: dimensionful (with v) in Eq. (27), dimensionless in Eq. (65); $\xi_{\chi\chi'}$ in (A18)/(B15) versus the energy $\xi_\chi$.}
+
+We have disentangled the notation as follows. The model label has been removed from all symbols ($R^\chi$, $\Xi$, $\nh^\chi$, $H^\chi$, $O^\chi$), since $\Xi$ itself specifies the model, and the models are referred to as models $a$, $b$, and $c$ in the text. The dimensionless field is now $\alpha_B$, the symbol already used in Appendix~A, in the text and in the axis labels of the figures. The symbol $\alpha$ is thus reserved for the Cartesian index of the spin current. The exponent $\kappa=1+2/J$ of Appendix~B has been replaced by $a+2$. The matrix $\mathcal A$ is now dimensionless everywhere, with $\Lambda^j_\chi=\tau\,v\,\hat k_l\,\mathcal A_{lj}$ and $\sigma_{ij}(0)=\sigma_0\,\mathcal A_{ij}$, and Eq.~(65) refers to the same matrix. The coefficients $\xi_{\chi\chi'}$ of Appendices~A and B have been replaced by $\varkappa^{\chi\chi'}_\parallel$.
+
+\item {\color{blue} The title of Sec. IV B, ``Anisotropic velocities and tilts'', does not match its content, which treats only tilts.}
+
+The section has been retitled ``Zero-field conductivity and tilts''.
+
+\item {\color{blue} Typos: ``WSMS/mWSMs'' (Sec. I); ``sffect'' $\to$ ``Effect'' in the title of Ref. [28].}
+
+Both have been corrected.
+
+\item {\color{blue} Please ensure that Refs. [18], [19] and [29] are accessible to readers and referees, and check the arXiv identifiers.}
+
+We have checked all three. Ref.~[18] is publicly available on SSRN (DOI 10.2139/ssrn.7646118). Refs.~[19] and [29] are publicly available as arXiv:2611.01398 and arXiv:2608.17627, and their arXiv DOIs have been added.
+
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{\bf Corrections from the re-examination of the calculations}
+
+Before preparing this response, we have re-examined all the calculations of the manuscript. The analytical results have been checked against independent codes, which do not use the Galerkin solver. These cover the zero-field tensors of Eqs.~(27), (28), and (31), all coefficients of Table~I for random orientations of $\nh$ and of the tilts, Eqs.~(79)--(82), all entries of Table~III, Eq.~(88), the node imbalance of Eqs.~(56) and (89) for all $J$ and all combinations of $\eta_B$ and $\eta_O$, and the axial integral of Appendix~B. All of them have been confirmed to at least eight digits. The re-examination has led to the following corrections, which are shown in orange.
+
+\begin{enumerate}
+
+\item Table~V (now Table~VI) and Fig.~5: the critical ratios for $J=3$ at $\psi=90^\circ$ are $0.85$ (untilted), $1.66$ (opposite tilts), and $0.85$ (equal tilts), instead of $0.85$, $1.56$, and $0.84$. The original Galerkin values were not converged at the cutoff $L=12$, where the coefficient of $\alpha_B^2$ varies slowly near its root. At intermediate angles, the roots for $J=3$ change by less than $0.2\%$ between $L=12$ and $L=20$.
+
+\item Table~V (now Table~VI): the critical ratio for $J=1$ with opposite tilts at $\psi=0$ is $4.35$ (step-free) instead of $4.37$, as explained in our reply to Major comment 5. The columns at $\psi=0^\circ$ and $90^\circ$ now list the step-free values of the closed sectors.
+
+\item Fig.~7: we have recomputed the critical ratio as a function of $\upsilon$ for all the panels, and the figure now shows these data. The roots below $0.2$ have been recomputed with the halved step. The qualitative conclusions of Sec.~IV D are unchanged.
+
+\item The corrections of Sec.~IV C on the tilt conditions of the symmetry relations for $J=2$, on the validity of Eqs.~(35) and (36) for $J=2$, and on the number of independent elements in Table~IV (now Table~V) have resulted from the derivation requested by Reviewer 2. They are described in our reply to Major comment 3 and are shown in blue.
+
+\end{enumerate}
+\end{document}

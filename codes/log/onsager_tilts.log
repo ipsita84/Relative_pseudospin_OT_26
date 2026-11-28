@@ -1,0 +1,3 @@
+untilted : |s(n) - s(Pn)| = 5.06e-16,  Onsager |s(B,t) - s^T(-B,-t)| = 6.41e-07  (floor, psi = 0: 6.33e-07)
+opposite : |s(n) - s(Pn)| = 4.54e-16,  Onsager |s(B,t) - s^T(-B,-t)| = 8.18e-06  (floor, psi = 0: 6.20e-06)
+equal    : |s(n) - s(Pn)| = 4.05e-02,  Onsager |s(B,t) - s^T(-B,-t)| = 4.05e-02  (floor, psi = 0: 3.80e-06)
