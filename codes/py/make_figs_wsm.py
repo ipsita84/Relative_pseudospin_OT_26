@@ -129,7 +129,7 @@ def fig_rc(out):
             'eqB': (fs.TEAL, '--', r'$\mathbf{t}_\pm\parallel\mathbf{B}$'), 'opn': (fs.PURP, '-', r'$\mathbf{t}_+=-\mathbf{t}_-\parallel\mathbf{n}$')}
     fig, ax = fs.new_fig(1, 1)
     SEC = {(r['cfg'], r['psi']): r['roots'] for r in json.load(open(datafile('sector_roots.json'))) if r['J'] == 1 and r['roots']}
-    PSTAR = json.load(open(datafile('psi_star_J1.json')))
+    FOLD = json.load(open(datafile('fold_psi_J1.json')))     # fold_psi_J1.py: behaviour of r_c near pi/2
     if ('opB', 0) in SEC: SEC[('opn', 0)] = SEC[('opB', 0)]            # at psi = 0, n || B and the opn configuration is that of opB
     for cfg, (c, ls, lab) in cols.items():
         f = datafile(f'crit_spin_{cfg}.json')
@@ -138,8 +138,14 @@ def fig_rc(out):
         D = [dict(r, roots=SEC.get((cfg, r['psi']), r['roots'])) for r in D]     # step-free sector values at psi = 0 (and 90 when present)
         if len(D) < 2: continue
         x = [np.radians(float(r['psi'])) for r in D]; y = [r['roots'][0] for r in D]
-        if cfg in PSTAR:                                   # r_c diverges at psi* (psi_star_J1.py): the curve leaves the frame there
-            ax[0].plot([x[-1], np.radians(PSTAR[cfg])], [y[-1], 1e3], color=c, ls=ls)
+        if cfg in ('eqB', 'opB'):                          # r_c diverges at psi*: the curve leaves the frame there
+            ax[0].plot([x[-1], np.radians(FOLD[cfg]['psi_star'])], [y[-1], 1e3], color=c, ls=ls)
+        if cfg == 'un':                                    # no divergence: the lower branch of roots ends at the fold psi**, where it
+            F = FOLD['un']                                 # joins the upper branch, which leaves the frame at psi*
+            lo = [p for p in F['lower'] if p[0] > D[-1]['psi']]; up = sorted(F['upper'], key=lambda p: -p[0])
+            bx = [x[-1]] + [np.radians(p[0]) for p in lo] + [np.radians(F['psi_fold'])] + [np.radians(p[0]) for p in up] + [np.radians(F['psi_star'])]
+            by = [y[-1]] + [p[1] for p in lo] + [F['r_fold']] + [p[1] for p in up] + [1e3]
+            ax[0].plot(bx, by, color=c, ls=ls)
         fs.points(ax[0], x, y, c, ls, lab)                 # eqB overlaps the untilted curve
     top = max(r['roots'][0] for r in json.load(open(datafile('sector_roots.json'))) if r['J'] == 1 and r['roots'])      # largest finite r_c (psi = 0)
     fs.labels(ax[0], r'$\psi$', r'$r_c$'); ax[0].set_ylim(0, 1.07 * top); fs.psi_axis(ax[0]); fs.legend(ax[0])

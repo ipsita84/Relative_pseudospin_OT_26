@@ -31,11 +31,15 @@ Symmetry and convergence checks (new in the revision)
   onsager_tilts.py      sigma(n) = sigma(P n) and the Onsager relation for J = 2 with untilted, opposite and equal tilts -> onsager_tilts.log
   rootL.py              critical ratio versus the cutoff L (J = 1, 2, 3) -> rootL_*.log, j3L.log
   psi_star_J1.py        J = 1: angle psi* at which r_c diverges (sign change of c_2 at large r_beta) -> psi_star_J1.json, psi_star_J1.log
+  fold_psi_J1.py        J = 1: behaviour of r_c near pi/2 (supersedes psi_star_J1.py for fig_spin_rc).  Tilts along B: c_2 decreases
+                        monotonically with r_beta, r_c diverges at psi* (limit at r_beta = 200) and leaves the window r_beta <= 12.8 at psi_win.
+                        Untilted: c_2 has a minimum near r_beta = 4.4, r_c does not diverge but ends at the fold psi** (r_c = 4.45), where it
+                        joins a second root that enters from large r_beta at psi* -> fold_psi_J1.json, fold_psi_J1.log
 
 Figures and scans
   figstyle.py           common plotting scheme (600 dpi output)
   make_figs_wsm.py      J = 1: fig_spin_mag, fig_spin_tilt, fig_spin_rc      (python make_figs_wsm.py [data] [crit ...] [plot] [outdir])
-                        fig_spin_rc: the curves are extended towards psi* and leave the frame there
+                        fig_spin_rc: tilted curves leave the frame at psi*; the untilted curve follows the fold (fold_psi_J1.json)
   make_figs_mwsm.py     J = 2, 3: fig_mw_mag, fig_mw_rc, fig_mw_zero, fig_mw_angle, fig_mw_rcangle   (python make_figs_mwsm.py plot [outdir])
   rc_angle_scan.py      critical ratio versus the field angle ups (fig_mw_rcangle): python rc_angle_scan.py J cfg [L], cfg = un, opp, eq
                         -> crit_mwangle_J{J}.json, crit_mwangle_{opp,eq}_J{J}.json, rcangle_J{J}.log  (roots below 0.2 also with the halved step: root_half)
@@ -50,7 +54,8 @@ Data in json/ and npz/ (read by the plotting codes; reuse them for replots and c
   crit_mwspin_J{2,3}_{un,opB,eqB}.json   J = 2, 3 critical ratios versus psi
   crit_mwangle*.json                     critical ratios versus ups (computed in the revision; they replace the earlier read-off values);
                                          J = 2, t_+ = -t_-, psi = 90: extra angles ups = 5, 6.5, 7.5, 10, 15, 20 deg (r_c diverges below about 6 deg)
-  psi_star_J1.json                       J = 1 divergence angles psi* (untilted, equal and opposite tilts along B)
+  psi_star_J1.json                       J = 1 sign-change angles of c_2 at r_beta = 40 (superseded by fold_psi_J1.json)
+  fold_psi_J1.json                       J = 1 psi*, psi_win, and the fold of the untilted curve (both branches of roots)
   sector_roots.json                      step-free critical ratios of the closed sectors
   fallback_rcangle.json                  values read off the figure of the first submission; used only as start values of the bracketing in rc_angle_scan.py
 
