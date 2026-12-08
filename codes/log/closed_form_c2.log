@@ -1,4 +1,0 @@
-kappa = -1: max relative deviation from the sector solver at 8 random varpi: 1.0e-12
-kappa = +1: max relative deviation from the sector solver at 8 random varpi: 2.5e-13
-kappa = -1: varpi_c = 0.437807, r_c = 0.88247
-kappa = +1: min over (0,1] of 45 w c_2 = 13.5000 (> 0: no sign change)
