@@ -1,0 +1,17 @@
+(i) deviation from sigma_ij = e_i e_j sigma_ji, J = 2, ups = 40 deg, psi = 45 deg
+  untilted  phi_n=  0: 1.0e-05  phi_n= 90: 1.0e-05  phi_n= 30: 6.1e-06
+  opposite  phi_n=  0: 2.8e-05  phi_n= 90: 2.7e-05  phi_n= 30: 1.5e-04
+  equal     phi_n=  0: 1.8e-05  phi_n= 90: 2.8e-02  phi_n= 30: 1.4e-02
+  J = 3, untilted    phi_n=  0: 5.1e-04  phi_n= 90: 1.2e-03  phi_n= 30: 6.7e-04
+(ii) Onsager, J = 2, ups = 40 deg, psi = 45 deg, phi_n = 30 deg
+  eta_B = eta_O = 1, untilted : |s(B,t) - s^T(-B,-t)| = 1.0e-05,  |s(B,t) - s^T(-B,t)| = 1.0e-05
+  eta_B = eta_O = 1, opposite : |s(B,t) - s^T(-B,-t)| = 2.8e-05,  |s(B,t) - s^T(-B,t)| = 2.6e-01
+  eta_B = eta_O = 0, untilted : |s(B,t) - s^T(-B,-t)| = 4.8e-06,  |s(B,t) - s^T(-B,t)| = 4.8e-06
+  eta_B = eta_O = 0, opposite : |s(B,t) - s^T(-B,-t)| = 1.6e-05,  |s(B,t) - s^T(-B,t)| = 1.6e-05
+(iii) B || z, J = 2, psi = 45 deg, untilted
+  sigma =
+ [[ 1.367503e-01 -3.396420e-01  8.726498e-19]
+ [ 3.396420e-01  1.367503e-01  2.751917e-18]
+ [ 5.389536e-18  7.567773e-18  1.014640e+00]] 
+  sigma_xy + sigma_yx = 5.551115123125783e-17  sigma_xx - sigma_yy = -2.7755575615628914e-17
+  equal tilts: sigma_xy + sigma_yx = 5.238227894777125e-07  sigma_xx - sigma_yy = -0.012639447176314822  |sigma_xx| = 0.21080792678286558

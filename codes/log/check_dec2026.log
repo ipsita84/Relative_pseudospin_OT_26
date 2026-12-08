@@ -1,0 +1,15 @@
+Independent re-checks (Dec 2026), codes that do not use the Galerkin or sector solvers of the package
+c2_num.py (closed form Eq. eqc2closed, own m=0 sector with exact k_F, contour in complex alpha_B):
+ varpi=0.1: k=-1 7.1147474747 (paper 7.1147474747) | k=+1 8.5582222222 (paper 8.5582222222)
+ varpi=0.3: k=-1 0.8379487179 (0.8379487179) | k=+1 1.9840000000 (1.9840000000)
+ varpi=0.6: k=-1 -0.4100000000 (-0.4100000000) | k=+1 0.5626666667 (0.5626666667)
+ varpi=0.9: k=-1 -0.6622222222 (-0.6622222222) | k=+1 0.3804444444 (0.3804444444)
+ root varpi_c = 0.43780734, r_c = 0.88246793
+ node imbalance Eq. eqM0 (eta_B = eta_O = 1): agrees to 1e-9 for varpi = 0.2, 0.6 and kappa = -1, +1
+zero_tilt_check.py (own B = 0 solver, J = 1, random n and tilt directions, Richardson in t):
+ Table tabtiltXi, models a and b, opposite and equal tilts: max |numerical - table| = 8.0e-7 (coefficients of order 2)
+ Eq. eqMtilt1: M_{+,0} and M_{+,p} agree to 1e-6 for models a and b
+tilt_coeffs_J.py (sympy, m = 0 sector expanded to O(tbar^2)):
+ F_J(0) and z_J (kappa = -1, opposite tilts) reproduced for general J;
+ all four z_J entries of Table tabtiltJ reproduced exactly for J = 2, 3 and varpi = 1/5, 3/7
+ Eq. eqFJ: closed form equals 1 + J/(J+2) z^T R (I - Y R)^{-1} z to 1e-14 for J = 1, 2, 3
